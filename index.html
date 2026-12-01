@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="TermuxVoid is an independent Termux package ecosystem for Android and Linux. APT and Pacman repositories, Android tooling, builds, and terminal tools.">
   <meta name="keywords" content="termux, android, linux, security tools, reverse engineering, termuxvoid, apt repository, pacman repository">
-  <meta name="theme-color" content="#f6f8fa">
-  <script src="js/theme.js"></script>
+  <meta name="theme-color" content="#f3f6f3">
+  <script src="js/theme.js?v=terminal"></script>
   <title>TermuxVoid — Termux package ecosystem</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <meta property="og:title" content="TermuxVoid — Termux package ecosystem">
@@ -17,6 +17,21 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="ascii-backdrop" aria-hidden="true">
+<pre>        .         .          .       .
+     .        .---.       .        .
+          .-'     '-. .-'     '-.
+        .'  .----.   X   .----.  '.
+       /   /  <>  \     /  <>  \   \
+      |   |   __   | . |   __   |   |
+       \   \ '  ' /     \ '  ' /   /
+        '.  '----'   .   '----'  .'
+          '-._____.-' '-._____.-'
+       .      .       .       .      .
+    ------+-----+-----+-----+------
+        $ pkg search
+      apt + pacman // termuxvoid</pre>
+  </div>
 
   <a class="skip" href="#overview">Skip to content</a>
 
@@ -79,8 +94,14 @@
 
       <section class="intro" id="overview">
         <p class="crumb">TermuxVoid / Overview</p>
-        <h1>TermuxVoid</h1>
-        <p class="intro__lede">An independently maintained package ecosystem for Termux on Android. TermuxVoid publishes the same tools for APT and Pacman, with package scripts, PKGBUILDs, and source links kept in the open.</p>
+        <h1>Tools for Termux, built in the open.</h1>
+        <p class="intro__lede">An independent package ecosystem for Android's Termux. The same community-maintained tools ship for APT and Pacman, with build scripts and source links in the open.</p>
+
+        <div class="intro__links">
+          <a class="btn btn--primary" href="#registry">Browse packages</a>
+          <a class="btn btn--paper" href="#packages">Install repository</a>
+          <a class="intro__source" href="https://github.com/termuxvoid" target="_blank" rel="noopener">View source on GitHub</a>
+        </div>
 
         <dl class="facts">
           <div><dt>Packages</dt><dd><b id="toolCount">—</b></dd></div>
@@ -88,8 +109,6 @@
           <div><dt>Platform</dt><dd>Android 7.0+</dd></div>
           <div><dt>License</dt><dd>BSD-3-Clause</dd></div>
         </dl>
-
-        <p class="intro__links"><a href="#registry">Browse the package index</a> · <a href="#packages">Install the repository</a> · <a href="https://github.com/termuxvoid" target="_blank" rel="noopener">Source on GitHub</a></p>
 
         <p class="notice">TermuxVoid is an independent community project. It is not affiliated with or endorsed by the Termux project. Package scripts run with your permissions; read the <code>postinst</code> or <code>PKGBUILD</code> before installing a tool you do not trust.</p>
       </section>

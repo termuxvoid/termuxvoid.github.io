@@ -6,7 +6,7 @@
 
 const Theme = (() => {
   const STORAGE_KEY = 'termuxvoid-theme';
-  const COLORS = { dark: '#0d1117', light: '#f6f8fa' };
+  const COLORS = { dark: '#0a110c', light: '#f3f6f3' };
   const media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
   function savedTheme() {
