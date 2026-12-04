@@ -96,9 +96,7 @@
 
       <section class="section" id="projects">
         <div class="section-head">
-          <span class="eyebrow">Maintained here</span>
           <h2>Projects</h2>
-          <p class="section__subtitle">TermuxVoid is more than one repository. The community maintains packages, Android tooling, build ports, and terminal customization.</p>
         </div>
 
         <div class="table-wrap">
@@ -160,7 +158,6 @@
 
       <section class="section" id="registry">
         <div class="section-head">
-          <span class="eyebrow">Search and install</span>
           <h2>Package index</h2>
           <p class="section__subtitle">Live search reads the APT package index; the same catalog is published for Pacman. Search names, descriptions, and sections. Press <kbd>/</kbd> to focus, <kbd>Esc</kbd> to leave.</p>
         </div>
@@ -177,7 +174,7 @@
         <div class="index-status">
           <p class="search-meta" id="searchMeta" aria-live="polite">Loading packages…</p>
           <div class="syncline" id="syncLine">
-            <span class="sync"><i></i><span id="syncStamp">INDEX LOADED —</span></span>
+            <span class="sync"><i></i><span id="syncStamp">Index loaded</span></span>
             <span class="aside" id="syncAside">reading the repository…</span>
           </div>
         </div>
@@ -189,7 +186,6 @@
 
       <section class="section" id="packages">
         <div class="section-head">
-          <span class="eyebrow">Install</span>
           <h2>Use the packages</h2>
           <p class="section__subtitle">Using the APT bootstrap? Run the first command. Using the Pacman bootstrap? Run the second. Both publish the same package set.</p>
         </div>
@@ -201,7 +197,6 @@
             <div class="cmdplate">
               <div class="cmdplate__label">
                 <span>APT repository setup</span>
-                <span class="idx">CMD</span>
                 <button class="cmdplate__copy" type="button" data-copy="curl -fsSL https://v.gd/termuxvoid_apt | bash"><svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span class="copy-label">Copy</span></button>
               </div>
               <pre><code>curl -fsSL https://v.gd/termuxvoid_apt | bash</code></pre>
@@ -214,7 +209,6 @@
             <div class="cmdplate">
               <div class="cmdplate__label">
                 <span>Pacman repository setup</span>
-                <span class="idx">CMD</span>
                 <button class="cmdplate__copy" type="button" data-copy="curl -fsSL https://v.gd/termuxvoid_pacman | bash"><svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span class="copy-label">Copy</span></button>
               </div>
               <pre><code>curl -fsSL https://v.gd/termuxvoid_pacman | bash</code></pre>
@@ -224,12 +218,11 @@
 
         <div class="install-grid install-grid--tools">
           <div class="install-col">
-            <h3>Install a tool — APT</h3>
+            <h3>Install a tool (APT)</h3>
             <p class="install-note">Run <code>tvpkg</code> for a terminal UI over the same catalog.</p>
             <div class="cmdplate">
               <div class="cmdplate__label">
                 <span>Install with APT</span>
-                <span class="idx">CMD</span>
                 <button class="cmdplate__copy" type="button" data-copy="pkg install &lt;tool-name&gt;"><svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span class="copy-label">Copy</span></button>
               </div>
               <pre><code>pkg install &lt;tool-name&gt;</code></pre>
@@ -237,12 +230,11 @@
           </div>
 
           <div class="install-col">
-            <h3>Install a tool — Pacman</h3>
+            <h3>Install a tool (Pacman)</h3>
             <p class="install-note">Install from the same package set with <code>pacman</code>; <code>tvpkg</code> is the same catalog in a TUI.</p>
             <div class="cmdplate">
               <div class="cmdplate__label">
                 <span>Install with Pacman</span>
-                <span class="idx">CMD</span>
                 <button class="cmdplate__copy" type="button" data-copy="pacman -S &lt;tool-name&gt;"><svg class="ico ico--sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span class="copy-label">Copy</span></button>
               </div>
               <pre><code>pacman -S &lt;tool-name&gt;</code></pre>
@@ -285,9 +277,7 @@
 
       <section class="section" id="notes">
         <div class="section-head">
-          <span class="eyebrow">Questions</span>
           <h2>Notes</h2>
-          <p class="section__subtitle">Short answers, kept in sync with the repository README.</p>
         </div>
 
         <div class="notes">
@@ -335,7 +325,6 @@
 
       <section class="section" id="join">
         <div class="section-head">
-          <span class="eyebrow">Get involved</span>
           <h2>Community</h2>
           <p class="section__subtitle">Independently maintained by the Termux community. Report TermuxVoid package issues here, not to the official Termux project.</p>
         </div>
