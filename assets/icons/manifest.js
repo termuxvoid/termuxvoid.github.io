@@ -126,6 +126,7 @@ window.TV_ICONS = {
   "ip-changer": "ip-changer.svg",
   "ipinfo": "ipinfo.svg",
   "iplookup": "iplookup.svg",
+  "jadart": "jadart.png",
   "jcode": "jcode.svg",
   "john": "john.svg",
   "jsql": "jsql.svg",
