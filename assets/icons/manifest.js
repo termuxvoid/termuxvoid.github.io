@@ -198,6 +198,7 @@ window.TV_ICONS = {
   "pptool": "pptool.svg",
   "publiceye": "publiceye.svg",
   "pwndrop": "pwndrop.png",
+  "python-capstone": "python-capstone.png",
   "python-pandas": "python-pandas.svg",
   "pywhat": "pywhat.png",
   "qdl": "qdl.svg",
