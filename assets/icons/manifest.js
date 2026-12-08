@@ -169,6 +169,7 @@ window.TV_ICONS = {
   "nuclei": "nuclei.svg",
   "numinfo": "numinfo.svg",
   "nvchad": "nvchad.svg",
+  "ollvm-termux": "ollvm-termux.svg",
   "omniroute": "omniroute.svg",
   "onionsearch": "onionsearch.svg",
   "openbullet": "openbullet.svg",
