@@ -140,6 +140,7 @@ window.TV_ICONS = {
   "lazyvim": "lazyvim.svg",
   "linkwizard": "linkwizard.svg",
   "linux-exploit-suggester": "linux-exploit-suggester.svg",
+  "llvm-custom": "llvm-custom.svg",
   "local2onion": "local2onion.svg",
   "locateme": "locateme.svg",
   "lunarvim": "lunarvim.svg",
