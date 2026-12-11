@@ -136,7 +136,7 @@ window.TV_ICONS = {
   "keysigner": "keysigner.svg",
   "kimi-code": "kimi-code.svg",
   "knockpy": "knockpy.svg",
-  "laudacode": "laudacode.svg",
+  "laudacode": "laudacode.png",
   "lazyvim": "lazyvim.svg",
   "linkwizard": "linkwizard.svg",
   "linux-exploit-suggester": "linux-exploit-suggester.svg",
