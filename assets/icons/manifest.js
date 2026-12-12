@@ -273,6 +273,7 @@ window.TV_ICONS = {
   "wafw00f": "wafw00f.svg",
   "waybackurls": "waybackurls.svg",
   "waymap": "waymap.svg",
+  "waymore": "waymore.svg",
   "webhost": "webhost.svg",
   "webinfo": "webinfo.svg",
   "webserver": "webserver.svg",
