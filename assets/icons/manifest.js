@@ -137,6 +137,7 @@ window.TV_ICONS = {
   "kimi-code": "kimi-code.svg",
   "knockpy": "knockpy.svg",
   "laudacode": "laudacode.png",
+  "laudale": "laudale.svg",
   "lazyvim": "lazyvim.svg",
   "linkwizard": "linkwizard.svg",
   "linux-exploit-suggester": "linux-exploit-suggester.svg",
