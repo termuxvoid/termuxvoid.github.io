@@ -187,6 +187,7 @@ window.TV_ICONS = {
   "parrot-cli": "parrot-cli.svg",
   "pdfcracker": "pdfcracker.svg",
   "peass": "peass.svg",
+  "perl-net-ssleay": "perl-net-ssleay.svg",
   "phishmailer": "phishmailer.png",
   "phoneinfo": "phoneinfo.svg",
   "phoneinfoga": "phoneinfoga.svg",
