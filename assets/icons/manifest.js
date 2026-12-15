@@ -122,6 +122,7 @@ window.TV_ICONS = {
   "infect": "infect.svg",
   "instaghost": "instaghost.png",
   "instajack": "instajack.svg",
+  "interactsh": "interactsh.svg",
   "interlace": "interlace.png",
   "ip-changer": "ip-changer.svg",
   "ipinfo": "ipinfo.svg",
