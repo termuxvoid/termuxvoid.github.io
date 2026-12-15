@@ -259,6 +259,7 @@ window.TV_ICONS = {
   "the-theif": "the-theif.svg",
   "theharvester": "theharvester.svg",
   "thezoo": "thezoo.png",
+  "tlsx": "tlsx.svg",
   "tookie-osint": "tookie-osint.svg",
   "trufflehog": "trufflehog.png",
   "tte": "tte.svg",
