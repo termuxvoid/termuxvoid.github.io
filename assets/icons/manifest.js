@@ -167,6 +167,7 @@ window.TV_ICONS = {
   "nethunter-cli": "nethunter-cli.svg",
   "ngrok": "ngrok.svg",
   "nikto": "nikto.svg",
+  "nixmux": "nixmux.png",
   "nosqli": "nosqli.svg",
   "nuclei": "nuclei.svg",
   "numinfo": "numinfo.svg",
