@@ -26,6 +26,7 @@ window.TV_ICONS = {
   "arjun": "arjun.svg",
   "arsenal-ng": "arsenal-ng.svg",
   "asciibanner": "asciibanner.svg",
+  "autorecon": "autorecon.png",
   "bad-pdf": "bad-pdf.svg",
   "beef": "beef.svg",
   "bettercap": "bettercap.svg",
