@@ -220,6 +220,7 @@ window.TV_ICONS = {
   "reflutter": "reflutter.svg",
   "rkpairip": "rkpairip.svg",
   "ruby-nokogiri": "ruby-nokogiri.png",
+  "rust-anything": "rust-anything.svg",
   "scanqli": "scanqli.svg",
   "secretfinder": "secretfinder.svg",
   "setoolkit": "setoolkit.svg",
