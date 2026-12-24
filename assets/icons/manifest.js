@@ -136,6 +136,7 @@ window.TV_ICONS = {
   "katana": "katana.svg",
   "kerbrute": "kerbrute.svg",
   "keysigner": "keysigner.svg",
+  "kilocode": "kilocode.svg",
   "kimi-code": "kimi-code.svg",
   "knockpy": "knockpy.svg",
   "laudacode": "laudacode.png",
