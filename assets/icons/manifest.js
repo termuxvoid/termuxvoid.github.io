@@ -35,6 +35,7 @@ window.TV_ICONS = {
   "blackbox-framework": "blackbox-framework.svg",
   "blackhat": "blackhat.svg",
   "blesh": "blesh.svg",
+  "blood": "blood.svg",
   "bloodyad": "bloodyad.png",
   "blutter": "blutter.svg",
   "breacher": "breacher.svg",
