@@ -67,7 +67,6 @@ window.TV_ICONS = {
   "darksploit-framework": "darksploit-framework.svg",
   "darkterm": "darkterm.svg",
   "ddos": "ddos.svg",
-  "decepticon": "decepticon.png",
   "deepseek-harness": "deepseek-harness.svg",
   "dex2c": "dex2c.svg",
   "dirsearch": "dirsearch.svg",
